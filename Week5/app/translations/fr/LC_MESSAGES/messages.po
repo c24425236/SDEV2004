@@ -1,0 +1,117 @@
+# French translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-02-18 12:07+0000\n"
+"PO-Revision-Date: 2026-02-18 12:07+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: fr\n"
+"Language-Team: fr <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: templates/base.html:42
+msgid "Home"
+msgstr "Accueil"
+
+#: templates/base.html:44
+msgid "About"
+msgstr "À propos"
+
+#: templates/base.html:46
+msgid "Products"
+msgstr "Produits"
+
+#: templates/base.html:48
+msgid "Store"
+msgstr "Boutique"
+
+#: templates/about.html:11
+msgid "Strong Coffee, Strong Roots"
+msgstr "Café fort, racines solides"
+
+#: templates/about.html:12
+msgid "About Our Cafe"
+msgstr "À propos de notre café"
+
+#: templates/about.html:14
+msgid ""
+"Founded in 1987 by the Hernandez brothers, our establishment has been "
+"serving up rich coffee sourced from artisan farmers in various regions of"
+" South and Central America. We are dedicated to travelling the world, "
+"finding the best coffee, and bringing back to you here in our cafe."
+msgstr ""
+"Fondé en 1987 par les frères Hernandez, notre établissement sert un café "
+"riche provenant de producteurs artisanaux de différentes régions "
+"d’Amérique du Sud et d’Amérique centrale. Nous parcourons le monde à la "
+"recherche des meilleurs cafés pour vous les faire découvrir dans notre café."
+
+#: templates/about.html:16
+msgid "We guarantee that you will fall in"
+msgstr "Nous vous garantissons que vous tomberez"
+
+#: templates/about.html:17
+msgid "lust"
+msgstr "amoureux"
+
+#: templates/about.html:18
+msgid ""
+"with our decadent blends the moment you walk inside until you finish your"
+" last sip. Join us for your daily routine, an outing with friends, or "
+"simply just to enjoy some alone time."
+msgstr ""
+"sous le charme de nos mélanges gourmands dès votre entrée et jusqu’à la "
+"dernière gorgée. Rejoignez-nous pour votre routine quotidienne, une sortie "
+"entre amis ou simplement pour profiter d’un moment de détente en solo."
+
+#: templates/index.html:9
+msgid "Fresh Coffee"
+msgstr "Café frais"
+
+#: templates/index.html:10
+msgid "Worth Drinking"
+msgstr "Qui vaut la peine d’être dégusté"
+
+#: templates/index.html:12
+msgid ""
+"Every cup of our quality artisan coffee starts with locally sourced, hand"
+" picked ingredients. Once you try it, our coffee will be a blissful "
+"addition to your everyday morning routine - we guarantee it!"
+msgstr ""
+"Chaque tasse de notre café artisanal de qualité commence par des "
+"ingrédients locaux cueillis à la main. Une fois goûté, notre café "
+"deviendra un plaisir incontournable de votre routine matinale — garanti !"
+
+#: templates/index.html:13
+msgid "Visit Us Today!"
+msgstr "Venez nous rendre visite dès aujourd’hui !"
+
+#: templates/index.html:24
+msgid "Our Promise"
+msgstr "Notre promesse"
+
+#: templates/index.html:25
+msgid "To You"
+msgstr "Envers vous"
+
+#: templates/index.html:27
+msgid ""
+"When you walk into our shop to start your day, we are dedicated to "
+"providing you with friendly service, a welcoming atmosphere, and above "
+"all else, excellent products made with the highest quality ingredients. "
+"If you are not satisfied, please let us know and we will do whatever we "
+"can to make things right!"
+msgstr ""
+"Lorsque vous entrez dans notre café pour commencer votre journée, nous "
+"nous engageons à vous offrir un service chaleureux, une atmosphère "
+"accueillante et, surtout, des produits d’excellence préparés avec des "
+"ingrédients de la plus haute qualité. Si vous n’êtes pas satisfait, "
+"faites-le-nous savoir et nous ferons tout notre possible pour y remédier."
